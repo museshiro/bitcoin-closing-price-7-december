@@ -1,0 +1,1 @@
+{"description":"One exact Bitcoin closing-price call for Monday 7 December 2026 (Binance BTC/USDT) plus one sentence of concrete reasoning.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"bitcoin-closing-price-7-december","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
